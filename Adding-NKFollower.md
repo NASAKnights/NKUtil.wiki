@@ -21,8 +21,12 @@ NKFollower is an extension to HelixFollower which is a path following command th
     compile 'com.github.Team319:BobTrajectory:v2.0.0'
 ```
 
-4. Execute a Gradle Build (You'll need to be connected to the Internet or ethernet)
-5. You're done!!! You can start using NKFollower!
+4. If you want to use a certain field layout, check out the versions on Team 319's repository (here)[https://github.com/Team319/BobTrajectory] and replace the version on the compile statement (the formatting is ` compile 'com.github.<user name>:<repository name>:<version>'`). For example, there are a couple of versions for some fields below.
+    1) 2021 Infinite Recharge Game Challenge Field Layout - `v2.1.1`
+    2) 2020 Infinite Recharge Field Layout - `v2.1.0`
+    3) 2019 Destination: Deep Space Field Layout - `v2.0.0`
+5. Execute a Gradle Build (You'll need to be connected to the Internet or ethernet)
+6. You're done!!! You can start using NKFollower!
 
 ## Implementing NKFollower into your code
 
