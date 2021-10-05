@@ -17,7 +17,7 @@ NKFollower is an extension to HelixFollower which is a path following command th
 3. Next, you'll need to add the following lines to your dependencies block in the `build.gradle` file.
 
 ```
-    compile 'com.github.LeviWalker:HelixUtilities:v2021.1.0'
+    compile 'com.github.LeviWalker:HelixUtilities:v2021.2.0'
     compile 'com.github.Team319:BobTrajectory:v2.0.0'
 ```
 
