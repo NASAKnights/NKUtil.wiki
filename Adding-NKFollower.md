@@ -17,7 +17,7 @@ NKFollower is an extension to HelixFollower which is a path following command th
 3. Next, you'll need to add the following lines to your dependencies block in the `build.gradle` file.
 
 ```
-    compile 'com.github.LeviWalker:HelixUtilities:v2021.2.0'
+    compile 'com.github.NASAKnights:HelixUtilities:v2021.2.0'
     compile 'com.github.Team319:BobTrajectory:v2.0.0'
 ```
 
@@ -37,7 +37,7 @@ NKFollower is an extension to HelixFollower which is a path following command th
     3) To be able to reset both encoders
     4) To convert the encoder value into feet for both sides
     5) To find the current angle using a gyro in radians
-    6) To be able to drive each side of your drivetrain with a set velocity with a PID loop (having accurate velocities is very important to this software)
+    6) To be able to drive each side of your drivetrain with a set velocity with a PID loop (having accurate velocities is very important to this. software). Adding Feed-forward is highly recommended.
     7) To get and convert velocity from your encoder into feet per second (for the PID loop mention in (vi))
 3. Next, you'll need to initialize NKFollower in the `Robot.java` file. In the `robotInit` method, call the `NKFollower.initNKFollower` method and pass in an instance of your drivetrain object. If you would like to schedule a command at the same time, just pass in a `Path` or an NKFollower object after the drivetrain. 
 4. Lastly, if you haven't scheduled your autonomous routine yet (with the `NKFollower.initNKFollower` method), you'll need to make an NKFollower command by calling the `NKFollower.createNKFollower` method and pass in a Path object generated with BobTrajctory or an existing NKHelixHelper command. You can start the command by calling the `Command.schedule` method.
