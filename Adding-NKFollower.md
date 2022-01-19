@@ -1,0 +1,2 @@
+# Adding NKUtil
+Due to issues with building on the jitpack.io server, jitpack.io is unable to support this repository at this time. As a solution to this problem, you can clone the repository (v2022.1.2 and above) and create a local maven by running `.\gradlew build publishToMavenLocal`. I apologize if this creates an inconvenience for you, but I will be working on trying to remove this error for later use.
